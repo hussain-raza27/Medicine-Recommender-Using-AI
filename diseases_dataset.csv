@@ -1,0 +1,1001 @@
+symptoms,disease,medicine,sensitivity
+"sore throat, cough",Common Cold,Antihistamines,Moderate
+"facial pain, runny nose",Sinusitis,Amoxicillin,Moderate
+"diarrhea, nausea, vomiting",Food Poisoning,"ORS, Loperamide",Moderate
+"runny nose, rash",Allergy,Loratadine,Moderate
+"fever, fatigue",Flu,Oseltamivir,Low
+"muscle pain, joint pain, fatigue",Arthritis,Ibuprofen,High
+runny nose,Common Cold,Antihistamines,Moderate
+fever,temperature,Paracetamol,Low
+"nausea, abdominal pain, vomiting",Gastritis,Omeprazole,Moderate
+"sensitivity to light, headache, nausea",Migraine,Sumatriptan,Low
+diarrhea,Food Poisoning,"ORS, Loperamide",Low
+"vomiting, abdominal pain",Gastritis,Omeprazole,Low
+"abdominal pain, nausea",Gastritis,Omeprazole,Low
+nausea,Migraine,Sumatriptan,Low
+"headache, runny nose, facial pain",Sinusitis,Amoxicillin,Moderate
+"dizziness, chest pain",Heart Attack,"Aspirin, Nitroglycerin",Low
+"fever, fatigue",Flu,Oseltamivir,High
+"muscle pain, fatigue, joint pain",Arthritis,Ibuprofen,High
+cough,Flu,Oseltamivir,Moderate
+"vomiting, abdominal pain, nausea",Gastritis,Omeprazole,High
+sensitivity to light,Migraine,Sumatriptan,Moderate
+"abdominal pain, vomiting, nausea",Gastritis,Omeprazole,Moderate
+"vomiting, diarrhea, nausea",Food Poisoning,"ORS, Loperamide",Low
+"sore throat, rash, runny nose",Allergy,Loratadine,High
+cough,Flu,Oseltamivir,Moderate
+shortness of breath,COVID-19,"Paracetamol, Antivirals",Low
+"cough, sore throat",Common Cold,Antihistamines,High
+"shortness of breath, fever",COVID-19,"Paracetamol, Antivirals",High
+"dizziness, shortness of breath",Heart Attack,"Aspirin, Nitroglycerin",Low
+fever,COVID-19,"Paracetamol, Antivirals",Moderate
+"chest pain, shortness of breath, dizziness",Heart Attack,"Aspirin, Nitroglycerin",Low
+"headache, facial pain",Sinusitis,Amoxicillin,Moderate
+"diarrhea, nausea, vomiting",Food Poisoning,"ORS, Loperamide",High
+"abdominal pain, vomiting, nausea",Gastritis,Omeprazole,Low
+"chest pain, shortness of breath",Heart Attack,"Aspirin, Nitroglycerin",Moderate
+"fever, cough, fatigue",Flu,Oseltamivir,Low
+"headache, facial pain, runny nose",Sinusitis,Amoxicillin,High
+abdominal pain,Gastritis,Omeprazole,Moderate
+nausea,Food Poisoning,"ORS, Loperamide",Low
+cough,Common Cold,Antihistamines,High
+fatigue,Arthritis,Ibuprofen,Low
+"chest pain, dizziness",Heart Attack,"Aspirin, Nitroglycerin",High
+"abdominal pain, nausea",Gastritis,Omeprazole,High
+"cough, fatigue",Flu,Oseltamivir,High
+shortness of breath,COVID-19,"Paracetamol, Antivirals",High
+"dizziness, shortness of breath, chest pain",Heart Attack,"Aspirin, Nitroglycerin",Low
+"joint pain, muscle pain, fatigue",Arthritis,Ibuprofen,High
+shortness of breath,Heart Attack,"Aspirin, Nitroglycerin",Low
+fatigue,Flu,Oseltamivir,Low
+"facial pain, headache",Sinusitis,Amoxicillin,Moderate
+"nausea, diarrhea",Food Poisoning,"ORS, Loperamide",Moderate
+"muscle pain, fatigue, joint pain",Arthritis,Ibuprofen,High
+"fatigue, fever, cough",Flu,Oseltamivir,High
+fatigue,Arthritis,Ibuprofen,Low
+muscle pain,Arthritis,Ibuprofen,Moderate
+"joint pain, muscle pain, fatigue",Arthritis,Ibuprofen,Moderate
+joint pain,Arthritis,Ibuprofen,Moderate
+"nausea, vomiting, diarrhea",Food Poisoning,"ORS, Loperamide",High
+"runny nose, rash, sore throat",Allergy,Loratadine,High
+"sore throat, runny nose, rash",Allergy,Loratadine,Moderate
+"vomiting, nausea",Gastritis,Omeprazole,High
+"shortness of breath, cough, fever",COVID-19,"Paracetamol, Antivirals",Moderate
+"facial pain, headache",Sinusitis,Amoxicillin,High
+"headache, runny nose, facial pain",Sinusitis,Amoxicillin,Moderate
+"shortness of breath, dizziness",Heart Attack,"Aspirin, Nitroglycerin",Low
+shortness of breath,Heart Attack,"Aspirin, Nitroglycerin",Low
+muscle pain,Arthritis,Ibuprofen,Moderate
+sore throat,Common Cold,Antihistamines,High
+"sensitivity to light, headache, nausea",Migraine,Sumatriptan,Moderate
+fatigue,Flu,Oseltamivir,Moderate
+"vomiting, diarrhea",Food Poisoning,"ORS, Loperamide",Low
+nausea,Gastritis,Omeprazole,Moderate
+sore throat,Common Cold,Antihistamines,Low
+nausea,Food Poisoning,"ORS, Loperamide",High
+vomiting,Food Poisoning,"ORS, Loperamide",Low
+"cough, fever",Flu,Oseltamivir,Low
+sore throat,Allergy,Loratadine,Moderate
+"facial pain, headache, runny nose",Sinusitis,Amoxicillin,High
+"sore throat, rash, runny nose",Allergy,Loratadine,Low
+"diarrhea, vomiting",Food Poisoning,"ORS, Loperamide",Moderate
+"headache, nausea",Migraine,Sumatriptan,High
+facial pain,Sinusitis,Amoxicillin,High
+sore throat,Common Cold,Antihistamines,Low
+dizziness,Heart Attack,"Aspirin, Nitroglycerin",High
+sore throat,Allergy,Loratadine,Low
+cough,Common Cold,"Paracetamol, Antivirals",Low
+"shortness of breath, cough, fever",COVID-19,"Paracetamol, Antivirals",High
+dizziness,Heart Attack,"Aspirin, Nitroglycerin",High
+chest pain,Heart Attack,"Aspirin, Nitroglycerin",High
+"chest pain, dizziness, shortness of breath",Heart Attack,"Aspirin, Nitroglycerin",Moderate
+rash,Allergy,Loratadine,High
+runny nose,Allergy,Loratadine,Low
+"nausea, headache, sensitivity to light",Migraine,Sumatriptan,High
+"cough, runny nose, sore throat",Common Cold,Antihistamines,Low
+facial pain,Sinusitis,Amoxicillin,High
+Leg pain,Common Disease,Multivitamins and Beflam,Low
+"nausea, vomiting",Food Poisoning,"ORS, Loperamide",Low
+"vomiting, nausea, diarrhea",Food Poisoning,"ORS, Loperamide",Moderate
+"dizziness, shortness of breath",Heart Attack,"Aspirin, Nitroglycerin",Moderate
+joint pain,Arthritis,Ibuprofen,Low
+runny nose,Common Cold,Antihistamines,High
+"nausea, diarrhea",Food Poisoning,"ORS, Loperamide",Moderate
+runny nose,Common Cold,Antihistamines,Moderate
+"chest pain, shortness of breath",Heart Attack,"Aspirin, Nitroglycerin",Moderate
+rash,Allergy,Loratadine,Moderate
+"facial pain, runny nose, headache",Sinusitis,Amoxicillin,Moderate
+"headache, sensitivity to light",Migraine,Sumatriptan,Low
+"joint pain, fatigue",Arthritis,Ibuprofen,Moderate
+"chest pain, dizziness, shortness of breath",Heart Attack,"Aspirin, Nitroglycerin",Moderate
+"fever, fatigue",Flu,Oseltamivir,Moderate
+"muscle pain, fatigue",Arthritis,Ibuprofen,Moderate
+headache,Sinusitis,Amoxicillin,High
+"joint pain, muscle pain",Arthritis,Ibuprofen,High
+"fatigue, cough, fever",Flu,Oseltamivir,High
+"fatigue, joint pain",Arthritis,Ibuprofen,High
+fever,COVID-19,"Paracetamol, Antivirals",Low
+"fatigue, cough",Flu,Oseltamivir,Low
+"nausea, sensitivity to light",Migraine,Sumatriptan,Moderate
+"fatigue, fever",Flu,Oseltamivir,Low
+runny nose,Allergy,Loratadine,Moderate
+muscle pain,Arthritis,Ibuprofen,High
+"rash, runny nose",Allergy,Loratadine,Low
+"vomiting, nausea",Gastritis,Omeprazole,Moderate
+"fatigue, cough",Flu,Oseltamivir,Low
+runny nose,Sinusitis,Amoxicillin,Moderate
+sore throat,Allergy,Loratadine,High
+"shortness of breath, dizziness, chest pain",Heart Attack,"Aspirin, Nitroglycerin",Low
+"fatigue, cough, fever",Flu,Oseltamivir,Moderate
+sensitivity to light,Migraine,Sumatriptan,Low
+sore throat,Common Cold,Antihistamines,Moderate
+"runny nose, headache, facial pain",Sinusitis,Amoxicillin,High
+"fever, cough, fatigue",Flu,Oseltamivir,Moderate
+"cough, runny nose, sore throat",Common Cold,Antihistamines,High
+"vomiting, diarrhea, nausea",Food Poisoning,"ORS, Loperamide",Low
+headache,Migraine,Sumatriptan,High
+"shortness of breath, cough",COVID-19,"Paracetamol, Antivirals",High
+fever,COVID-19,"Paracetamol, Antivirals",High
+"joint pain, muscle pain",Arthritis,Ibuprofen,Moderate
+sore throat,Common Cold,Antihistamines,High
+"shortness of breath, chest pain",Heart Attack,"Aspirin, Nitroglycerin",Low
+shortness of breath,COVID-19,"Paracetamol, Antivirals",Low
+dizziness,Heart Attack,"Aspirin, Nitroglycerin",Moderate
+"diarrhea, nausea, vomiting",Food Poisoning,"ORS, Loperamide",Low
+"nausea, sensitivity to light, headache",Migraine,Sumatriptan,Moderate
+"headache, nausea, sensitivity to light",Migraine,Sumatriptan,Moderate
+"dizziness, shortness of breath",Heart Attack,"Aspirin, Nitroglycerin",High
+cough,Flu,Oseltamivir,High
+"facial pain, headache",Sinusitis,Amoxicillin,Low
+joint pain,Arthritis,Ibuprofen,Low
+"cough, shortness of breath, fever",COVID-19,"Paracetamol, Antivirals",High
+joint pain,Arthritis,Ibuprofen,Moderate
+"abdominal pain, nausea",Gastritis,Omeprazole,Low
+sensitivity to light,Migraine,Sumatriptan,Moderate
+"muscle pain, joint pain, fatigue",Arthritis,Ibuprofen,Low
+sore throat,Common Cold,Antihistamines,Moderate
+"cough, shortness of breath, fever",COVID-19,"Paracetamol, Antivirals",Moderate
+"dizziness, chest pain",Heart Attack,"Aspirin, Nitroglycerin",Moderate
+"runny nose, headache, facial pain",Sinusitis,Amoxicillin,Low
+runny nose,Allergy,Loratadine,Moderate
+"abdominal pain, nausea",Gastritis,Omeprazole,Low
+"shortness of breath, fever, cough",COVID-19,"Paracetamol, Antivirals",Moderate
+"nausea, abdominal pain, vomiting",Gastritis,Omeprazole,High
+nausea,Migraine,Sumatriptan,Moderate
+"joint pain, muscle pain, fatigue",Arthritis,Ibuprofen,Moderate
+"sore throat, runny nose, cough",Common Cold,Antihistamines,Low
+"runny nose, cough",Common Cold,Antihistamines,Moderate
+"fever, fatigue",Flu,Oseltamivir,Low
+abdominal pain,Gastritis,Omeprazole,Moderate
+shortness of breath,COVID-19,"Paracetamol, Antivirals",Moderate
+joint pain,Arthritis,Ibuprofen,High
+"runny nose, facial pain",Sinusitis,Amoxicillin,Moderate
+fatigue,Flu,Oseltamivir,Moderate
+"fever, cough, fatigue",Flu,Oseltamivir,High
+"dizziness, chest pain, shortness of breath",Heart Attack,"Aspirin, Nitroglycerin",Low
+"sore throat, runny nose, rash",Allergy,Loratadine,Moderate
+"sensitivity to light, headache",Migraine,Sumatriptan,Moderate
+"shortness of breath, fever",COVID-19,"Paracetamol, Antivirals",Moderate
+"runny nose, sore throat",Allergy,Loratadine,Low
+"fever, shortness of breath, cough",COVID-19,"Paracetamol, Antivirals",Low
+sore throat,Common Cold,Antihistamines,Low
+"sensitivity to light, nausea",Migraine,Sumatriptan,Moderate
+"fatigue, muscle pain, joint pain",Arthritis,Ibuprofen,Moderate
+nausea,Food Poisoning,"ORS, Loperamide",Low
+"muscle pain, joint pain",Arthritis,Ibuprofen,Moderate
+"muscle pain, joint pain, fatigue",Arthritis,Ibuprofen,Moderate
+"vomiting, diarrhea, nausea",Food Poisoning,"ORS, Loperamide",High
+"dizziness, shortness of breath, chest pain",Heart Attack,"Aspirin, Nitroglycerin",Low
+"muscle pain, fatigue",Arthritis,Ibuprofen,Moderate
+"vomiting, diarrhea",Food Poisoning,"ORS, Loperamide",High
+sensitivity to light,Migraine,Sumatriptan,Low
+"rash, sore throat, runny nose",Allergy,Loratadine,Low
+"runny nose, cough",Common Cold,Antihistamines,Low
+"nausea, abdominal pain, vomiting",Gastritis,Omeprazole,Low
+"vomiting, nausea, abdominal pain",Gastritis,Omeprazole,Low
+"diarrhea, vomiting, nausea",Food Poisoning,"ORS, Loperamide",Low
+"diarrhea, nausea, vomiting",Food Poisoning,"ORS, Loperamide",Moderate
+cough,Common Cold,Antihistamines,Low
+fever,COVID-19,"Paracetamol, Antivirals",Low
+sensitivity to light,Migraine,Sumatriptan,High
+abdominal pain,Gastritis,Omeprazole,High
+cough,COVID-19,"Paracetamol, Antivirals",Moderate
+"headache, nausea, sensitivity to light",Migraine,Sumatriptan,Moderate
+"fever, cough, fatigue",Flu,Oseltamivir,Low
+"nausea, abdominal pain, vomiting",Gastritis,Omeprazole,Moderate
+headache,Sinusitis,Amoxicillin,High
+fatigue,Flu,Oseltamivir,Moderate
+cough,COVID-19,"Paracetamol, Antivirals",High
+"facial pain, runny nose, headache",Sinusitis,Amoxicillin,Moderate
+"cough, fever",COVID-19,"Paracetamol, Antivirals",High
+"runny nose, cough",Common Cold,Antihistamines,High
+"shortness of breath, chest pain, dizziness",Heart Attack,"Aspirin, Nitroglycerin",High
+"shortness of breath, dizziness",Heart Attack,"Aspirin, Nitroglycerin",Moderate
+fever,Flu,Oseltamivir,High
+"dizziness, chest pain, shortness of breath",Heart Attack,"Aspirin, Nitroglycerin",High
+"fatigue, joint pain",Arthritis,Ibuprofen,Low
+"sore throat, runny nose, rash",Allergy,Loratadine,High
+"vomiting, diarrhea, nausea",Food Poisoning,"ORS, Loperamide",Moderate
+"cough, fever, shortness of breath",COVID-19,"Paracetamol, Antivirals",High
+fatigue,Flu,Oseltamivir,Moderate
+"runny nose, cough, sore throat",Common Cold,Antihistamines,High
+"nausea, diarrhea, vomiting",Food Poisoning,"ORS, Loperamide",High
+headache,Sinusitis,Amoxicillin,Low
+"chest pain, dizziness",Heart Attack,"Aspirin, Nitroglycerin",Moderate
+"headache, sensitivity to light",Migraine,Sumatriptan,High
+"rash, sore throat",Allergy,Loratadine,High
+diarrhea,Food Poisoning,"ORS, Loperamide",Moderate
+"nausea, sensitivity to light",Migraine,Sumatriptan,Moderate
+cough,Common Cold,Antihistamines,Low
+vomiting,Gastritis,Omeprazole,Moderate
+facial pain,Sinusitis,Amoxicillin,Moderate
+"fever, fatigue, cough",Flu,Oseltamivir,Moderate
+runny nose,Sinusitis,Amoxicillin,High
+"nausea, abdominal pain, vomiting",Gastritis,Omeprazole,Low
+fever,Flu,Oseltamivir,Low
+"fatigue, muscle pain",Arthritis,Ibuprofen,Low
+"cough, fatigue",Flu,Oseltamivir,High
+"dizziness, shortness of breath, chest pain",Heart Attack,"Aspirin, Nitroglycerin",High
+"chest pain, shortness of breath",Heart Attack,"Aspirin, Nitroglycerin",High
+"fever, cough",Flu,Oseltamivir,High
+"fatigue, fever",Flu,Oseltamivir,Moderate
+"nausea, headache",Migraine,Sumatriptan,Low
+chest pain,Heart Attack,"Aspirin, Nitroglycerin",Moderate
+"chest pain, dizziness, shortness of breath",Heart Attack,"Aspirin, Nitroglycerin",High
+"shortness of breath, cough",COVID-19,"Paracetamol, Antivirals",Moderate
+"abdominal pain, nausea",Gastritis,Omeprazole,Low
+"sensitivity to light, headache",Migraine,Sumatriptan,Moderate
+"cough, fever, shortness of breath",COVID-19,"Paracetamol, Antivirals",Low
+runny nose,Sinusitis,Amoxicillin,High
+nausea,Gastritis,Omeprazole,Moderate
+"sore throat, runny nose",Common Cold,Antihistamines,High
+"muscle pain, joint pain",Arthritis,Ibuprofen,Moderate
+"facial pain, runny nose, headache",Sinusitis,Amoxicillin,High
+"muscle pain, joint pain",Arthritis,Ibuprofen,Low
+"muscle pain, joint pain",Arthritis,Ibuprofen,High
+"shortness of breath, cough, fever",COVID-19,"Paracetamol, Antivirals",Moderate
+"fatigue, fever, cough",Flu,Oseltamivir,High
+"fever, cough",Flu,Oseltamivir,Moderate
+"cough, sore throat, runny nose",Common Cold,Antihistamines,High
+headache,Migraine,Sumatriptan,Moderate
+"dizziness, chest pain, shortness of breath",Heart Attack,"Aspirin, Nitroglycerin",Low
+"fatigue, muscle pain, joint pain",Arthritis,Ibuprofen,Low
+"fever, shortness of breath",COVID-19,"Paracetamol, Antivirals",Low
+"nausea, headache, sensitivity to light",Migraine,Sumatriptan,Low
+"fatigue, fever",Flu,Oseltamivir,Low
+sore throat,Allergy,Loratadine,Low
+fever,Flu,Oseltamivir,Moderate
+shortness of breath,COVID-19,"Paracetamol, Antivirals",High
+"runny nose, rash, sore throat",Allergy,Loratadine,Moderate
+"fever, shortness of breath, cough",COVID-19,"Paracetamol, Antivirals",Low
+"fever, fatigue",Flu,Oseltamivir,High
+"fatigue, fever, cough",Flu,Oseltamivir,High
+"rash, sore throat, runny nose",Allergy,Loratadine,Low
+"fatigue, fever",Flu,Oseltamivir,Low
+"sore throat, rash, runny nose",Allergy,Loratadine,Moderate
+"cough, fever",Flu,Oseltamivir,High
+runny nose,Common Cold,Antihistamines,High
+"diarrhea, nausea",Food Poisoning,"ORS, Loperamide",Moderate
+"facial pain, runny nose, headache",Sinusitis,Amoxicillin,High
+"rash, runny nose",Allergy,Loratadine,High
+"abdominal pain, vomiting, nausea",Gastritis,Omeprazole,High
+"fever, cough",Flu,Oseltamivir,Low
+"fatigue, muscle pain",Arthritis,Ibuprofen,Moderate
+"muscle pain, fatigue",Arthritis,Ibuprofen,High
+"facial pain, headache, runny nose",Sinusitis,Amoxicillin,High
+"muscle pain, fatigue, joint pain",Arthritis,Ibuprofen,Low
+joint pain,Arthritis,Ibuprofen,High
+sore throat,Common Cold,Antihistamines,Moderate
+shortness of breath,Heart Attack,"Aspirin, Nitroglycerin",Moderate
+chest pain,Heart Attack,"Aspirin, Nitroglycerin",Moderate
+"headache, nausea",Migraine,Sumatriptan,Moderate
+diarrhea,Food Poisoning,"ORS, Loperamide",Low
+headache,Sinusitis,Amoxicillin,Low
+headache,Sinusitis,Amoxicillin,Low
+facial pain,Sinusitis,Amoxicillin,Low
+muscle pain,Arthritis,Ibuprofen,High
+"dizziness, shortness of breath",Heart Attack,"Aspirin, Nitroglycerin",Moderate
+muscle pain,Arthritis,Ibuprofen,Moderate
+"fatigue, joint pain",Arthritis,Ibuprofen,High
+"fatigue, cough, fever",Flu,Oseltamivir,Moderate
+nausea,Migraine,Sumatriptan,Low
+runny nose,Allergy,Loratadine,Low
+sore throat,Common Cold,Antihistamines,High
+"headache, nausea, sensitivity to light",Migraine,Sumatriptan,Low
+abdominal pain,Gastritis,Omeprazole,Moderate
+"runny nose, cough, sore throat",Common Cold,Antihistamines,Moderate
+"joint pain, muscle pain",Arthritis,Ibuprofen,Low
+"fever, cough",COVID-19,"Paracetamol, Antivirals",High
+shortness of breath,Heart Attack,"Aspirin, Nitroglycerin",Moderate
+"runny nose, sore throat",Allergy,Loratadine,Low
+"nausea, abdominal pain",Gastritis,Omeprazole,Moderate
+"cough, fatigue, fever",Flu,Oseltamivir,High
+sore throat,Common Cold,Antihistamines,High
+nausea,Gastritis,Omeprazole,Moderate
+"rash, runny nose, sore throat",Allergy,Loratadine,Low
+"nausea, abdominal pain, vomiting",Gastritis,Omeprazole,High
+shortness of breath,Heart Attack,"Aspirin, Nitroglycerin",Low
+headache,Migraine,Sumatriptan,High
+"chest pain, shortness of breath",Heart Attack,"Aspirin, Nitroglycerin",Moderate
+sore throat,Allergy,Loratadine,Moderate
+muscle pain,Arthritis,Ibuprofen,High
+"dizziness, shortness of breath, chest pain",Heart Attack,"Aspirin, Nitroglycerin",High
+muscle pain,Arthritis,Ibuprofen,Moderate
+vomiting,Food Poisoning,"ORS, Loperamide",Low
+joint pain,Arthritis,Ibuprofen,Moderate
+"sore throat, runny nose",Common Cold,Antihistamines,Moderate
+vomiting,Food Poisoning,"ORS, Loperamide",Low
+"fever, shortness of breath",COVID-19,"Paracetamol, Antivirals",Low
+"rash, runny nose, sore throat",Allergy,Loratadine,Moderate
+sore throat,Allergy,Loratadine,High
+"runny nose, sore throat, rash",Allergy,Loratadine,High
+"facial pain, headache",Sinusitis,Amoxicillin,High
+"muscle pain, joint pain",Arthritis,Ibuprofen,High
+"headache, runny nose, facial pain",Sinusitis,Amoxicillin,Low
+cough,Common Cold,Antihistamines,High
+fever,COVID-19,"Paracetamol, Antivirals",Low
+"chest pain, dizziness, shortness of breath",Heart Attack,"Aspirin, Nitroglycerin",Low
+"fever, fatigue, cough",Flu,Oseltamivir,High
+shortness of breath,Heart Attack,"Aspirin, Nitroglycerin",Low
+"facial pain, headache, runny nose",Sinusitis,Amoxicillin,High
+vomiting,Food Poisoning,"ORS, Loperamide",High
+rash,Allergy,Loratadine,Moderate
+"runny nose, sore throat, rash",Allergy,Loratadine,Low
+"headache, runny nose, facial pain",Sinusitis,Amoxicillin,Low
+"chest pain, shortness of breath, dizziness",Heart Attack,"Aspirin, Nitroglycerin",Low
+"runny nose, sore throat",Allergy,Loratadine,Moderate
+nausea,Migraine,Sumatriptan,Moderate
+"sensitivity to light, headache",Migraine,Sumatriptan,Moderate
+shortness of breath,COVID-19,"Paracetamol, Antivirals",Low
+fever,COVID-19,"Paracetamol, Antivirals",High
+"headache, runny nose, facial pain",Sinusitis,Amoxicillin,High
+fever,COVID-19,"Paracetamol, Antivirals",High
+"runny nose, sore throat, rash",Allergy,Loratadine,High
+"shortness of breath, fever",COVID-19,"Paracetamol, Antivirals",High
+headache,Migraine,Sumatriptan,High
+"sore throat, cough",Common Cold,Antihistamines,High
+fever,COVID-19,"Paracetamol, Antivirals",High
+runny nose,Common Cold,Antihistamines,High
+rash,Allergy,Loratadine,High
+fatigue,Arthritis,Ibuprofen,Moderate
+sore throat,Common Cold,Antihistamines,Moderate
+facial pain,Sinusitis,Amoxicillin,Moderate
+fever,Flu,Oseltamivir,High
+"nausea, vomiting, abdominal pain",Gastritis,Omeprazole,High
+fever,COVID-19,"Paracetamol, Antivirals",Low
+"headache, runny nose",Sinusitis,Amoxicillin,Low
+"sore throat, runny nose",Common Cold,Antihistamines,Moderate
+"fatigue, cough, fever",Flu,Oseltamivir,Moderate
+"cough, fever, fatigue",Flu,Oseltamivir,Low
+"headache, runny nose, facial pain",Sinusitis,Amoxicillin,Moderate
+"fever, cough, fatigue",Flu,Oseltamivir,High
+"runny nose, sore throat",Allergy,Loratadine,High
+"vomiting, nausea",Food Poisoning,"ORS, Loperamide",High
+fatigue,Flu,Oseltamivir,Moderate
+"nausea, vomiting, abdominal pain",Gastritis,Omeprazole,Low
+diarrhea,Food Poisoning,"ORS, Loperamide",Low
+"vomiting, nausea",Gastritis,Omeprazole,High
+"headache, runny nose",Sinusitis,Amoxicillin,Moderate
+"nausea, headache",Migraine,Sumatriptan,High
+facial pain,Sinusitis,Amoxicillin,Low
+"nausea, vomiting, abdominal pain",Gastritis,Omeprazole,High
+"nausea, abdominal pain",Gastritis,Omeprazole,Low
+"shortness of breath, chest pain, dizziness",Heart Attack,"Aspirin, Nitroglycerin",Low
+"cough, fever",Flu,Oseltamivir,High
+nausea,Migraine,Sumatriptan,High
+shortness of breath,Heart Attack,"Aspirin, Nitroglycerin",Moderate
+"sore throat, rash",Allergy,Loratadine,High
+"cough, shortness of breath",COVID-19,"Paracetamol, Antivirals",Moderate
+"abdominal pain, vomiting",Gastritis,Omeprazole,High
+"dizziness, chest pain",Heart Attack,"Aspirin, Nitroglycerin",High
+"joint pain, fatigue, muscle pain",Arthritis,Ibuprofen,Moderate
+"muscle pain, fatigue",Arthritis,Ibuprofen,High
+"nausea, vomiting",Food Poisoning,"ORS, Loperamide",Low
+muscle pain,Arthritis,Ibuprofen,Low
+headache,Migraine,Sumatriptan,Low
+"nausea, vomiting",Food Poisoning,"ORS, Loperamide",Moderate
+"fatigue, muscle pain",Arthritis,Ibuprofen,Low
+facial pain,Sinusitis,Amoxicillin,High
+cough,Common Cold,Antihistamines,High
+fever,COVID-19,"Paracetamol, Antivirals",High
+"nausea, abdominal pain",Gastritis,Omeprazole,Low
+dizziness,Heart Attack,"Aspirin, Nitroglycerin",Moderate
+"dizziness, chest pain, shortness of breath",Heart Attack,"Aspirin, Nitroglycerin",Low
+"cough, fever",COVID-19,"Paracetamol, Antivirals",Moderate
+"cough, sore throat",Common Cold,Antihistamines,Moderate
+sore throat,Common Cold,Antihistamines,Moderate
+"diarrhea, nausea",Food Poisoning,"ORS, Loperamide",Low
+muscle pain,Arthritis,Ibuprofen,Moderate
+"fever, fatigue, cough",Flu,Oseltamivir,Moderate
+"cough, fever, shortness of breath",COVID-19,"Paracetamol, Antivirals",High
+"joint pain, fatigue, muscle pain",Arthritis,Ibuprofen,Moderate
+"cough, sore throat, runny nose",Common Cold,Antihistamines,Moderate
+"shortness of breath, cough, fever",COVID-19,"Paracetamol, Antivirals",Low
+"runny nose, cough, sore throat",Common Cold,Antihistamines,Moderate
+cough,COVID-19,"Paracetamol, Antivirals",Low
+headache,Migraine,Sumatriptan,High
+"shortness of breath, cough, fever",COVID-19,"Paracetamol, Antivirals",High
+"sore throat, rash",Allergy,Loratadine,Low
+"headache, nausea, sensitivity to light",Migraine,Sumatriptan,Low
+"dizziness, shortness of breath, chest pain",Heart Attack,"Aspirin, Nitroglycerin",Moderate
+runny nose,Common Cold,Antihistamines,High
+"nausea, abdominal pain",Gastritis,Omeprazole,Low
+"sore throat, cough",Common Cold,Antihistamines,High
+abdominal pain,Gastritis,Omeprazole,Low
+"chest pain, dizziness",Heart Attack,"Aspirin, Nitroglycerin",Low
+"runny nose, rash",Allergy,Loratadine,High
+"joint pain, fatigue, muscle pain",Arthritis,Ibuprofen,High
+"fever, cough",COVID-19,"Paracetamol, Antivirals",Low
+"muscle pain, fatigue",Arthritis,Ibuprofen,Low
+"runny nose, rash, sore throat",Allergy,Loratadine,Moderate
+"cough, shortness of breath",COVID-19,"Paracetamol, Antivirals",Moderate
+muscle pain,Arthritis,Ibuprofen,High
+sensitivity to light,Migraine,Sumatriptan,High
+joint pain,Arthritis,Ibuprofen,Low
+"nausea, abdominal pain",Gastritis,Omeprazole,Moderate
+"cough, fatigue",Flu,Oseltamivir,High
+"runny nose, sore throat",Allergy,Loratadine,High
+nausea,Gastritis,Omeprazole,High
+"fever, fatigue",Flu,Oseltamivir,Moderate
+"fatigue, joint pain, muscle pain",Arthritis,Ibuprofen,Moderate
+"cough, shortness of breath, fever",COVID-19,"Paracetamol, Antivirals",High
+sore throat,Common Cold,Antihistamines,High
+"muscle pain, joint pain",Arthritis,Ibuprofen,Moderate
+headache,Sinusitis,Amoxicillin,High
+"nausea, diarrhea",Food Poisoning,"ORS, Loperamide",Low
+"facial pain, headache",Sinusitis,Amoxicillin,High
+"cough, shortness of breath, fever",COVID-19,"Paracetamol, Antivirals",Moderate
+"fatigue, joint pain",Arthritis,Ibuprofen,High
+headache,Sinusitis,Amoxicillin,Moderate
+"joint pain, fatigue, muscle pain",Arthritis,Ibuprofen,Low
+"chest pain, shortness of breath, dizziness",Heart Attack,"Aspirin, Nitroglycerin",Low
+cough,Common Cold,Antihistamines,Moderate
+"shortness of breath, chest pain, dizziness",Heart Attack,"Aspirin, Nitroglycerin",High
+"sensitivity to light, headache, nausea",Migraine,Sumatriptan,Low
+"abdominal pain, nausea",Gastritis,Omeprazole,Low
+"fatigue, fever",Flu,Oseltamivir,High
+"nausea, vomiting",Gastritis,Omeprazole,Moderate
+"headache, sensitivity to light, nausea",Migraine,Sumatriptan,High
+"cough, fatigue, fever",Flu,Oseltamivir,Moderate
+fatigue,Arthritis,Ibuprofen,High
+"dizziness, chest pain",Heart Attack,"Aspirin, Nitroglycerin",Low
+"fever, cough, shortness of breath",COVID-19,"Paracetamol, Antivirals",Low
+"fatigue, cough, fever",Flu,Oseltamivir,Low
+headache,Migraine,Sumatriptan,Moderate
+"joint pain, muscle pain",Arthritis,Ibuprofen,Low
+cough,COVID-19,"Paracetamol, Antivirals",High
+muscle pain,Arthritis,Ibuprofen,High
+"diarrhea, vomiting, nausea",Food Poisoning,"ORS, Loperamide",High
+rash,Allergy,Loratadine,Low
+"rash, runny nose",Allergy,Loratadine,Moderate
+"joint pain, fatigue",Arthritis,Ibuprofen,Moderate
+"fever, cough",Flu,Oseltamivir,Moderate
+"cough, sore throat",Common Cold,Antihistamines,Moderate
+"shortness of breath, fever",COVID-19,"Paracetamol, Antivirals",Moderate
+"nausea, abdominal pain, vomiting",Gastritis,Omeprazole,Moderate
+sore throat,Allergy,Loratadine,Low
+"headache, facial pain",Sinusitis,Amoxicillin,High
+"nausea, diarrhea, vomiting",Food Poisoning,"ORS, Loperamide",Low
+shortness of breath,Heart Attack,"Aspirin, Nitroglycerin",Low
+"rash, sore throat, runny nose",Allergy,Loratadine,High
+"vomiting, abdominal pain, nausea",Gastritis,Omeprazole,High
+headache,Sinusitis,Amoxicillin,Moderate
+fever,COVID-19,"Paracetamol, Antivirals",Low
+"cough, fever, shortness of breath",COVID-19,"Paracetamol, Antivirals",Moderate
+"shortness of breath, cough",COVID-19,"Paracetamol, Antivirals",Low
+vomiting,Food Poisoning,"ORS, Loperamide",High
+"vomiting, nausea",Gastritis,Omeprazole,High
+"fever, cough, fatigue",Flu,Oseltamivir,High
+sore throat,Allergy,Loratadine,Low
+dizziness,Heart Attack,"Aspirin, Nitroglycerin",Low
+"fever, fatigue, cough",Flu,Oseltamivir,High
+"nausea, vomiting",Food Poisoning,"ORS, Loperamide",High
+nausea,Migraine,Sumatriptan,High
+"shortness of breath, dizziness",Heart Attack,"Aspirin, Nitroglycerin",Low
+"facial pain, headache",Sinusitis,Amoxicillin,High
+"runny nose, cough, sore throat",Common Cold,Antihistamines,Low
+chest pain,Heart Attack,"Aspirin, Nitroglycerin",Low
+"nausea, headache",Migraine,Sumatriptan,Low
+cough,Flu,Oseltamivir,Low
+"cough, fever",Flu,Oseltamivir,Low
+"fever, fatigue, cough",Flu,Oseltamivir,Low
+diarrhea,Food Poisoning,"ORS, Loperamide",High
+muscle pain,Arthritis,Ibuprofen,Low
+runny nose,Allergy,Loratadine,Moderate
+"dizziness, shortness of breath, chest pain",Heart Attack,"Aspirin, Nitroglycerin",Low
+sensitivity to light,Migraine,Sumatriptan,Low
+fatigue,Arthritis,Ibuprofen,Low
+"dizziness, chest pain",Heart Attack,"Aspirin, Nitroglycerin",Low
+fatigue,Arthritis,Ibuprofen,High
+sensitivity to light,Migraine,Sumatriptan,High
+"runny nose, cough, sore throat",Common Cold,Antihistamines,Low
+"cough, shortness of breath, fever",COVID-19,"Paracetamol, Antivirals",High
+"shortness of breath, chest pain, dizziness",Heart Attack,"Aspirin, Nitroglycerin",Moderate
+"fatigue, cough, fever",Flu,Oseltamivir,Low
+"sensitivity to light, headache, nausea",Migraine,Sumatriptan,Low
+fatigue,Flu,Oseltamivir,High
+shortness of breath,COVID-19,"Paracetamol, Antivirals",High
+shortness of breath,Heart Attack,"Aspirin, Nitroglycerin",Moderate
+"diarrhea, nausea, vomiting",Food Poisoning,"ORS, Loperamide",High
+sensitivity to light,Migraine,Sumatriptan,Moderate
+"sensitivity to light, nausea, headache",Migraine,Sumatriptan,Moderate
+"joint pain, muscle pain, fatigue",Arthritis,Ibuprofen,High
+cough,Flu,Oseltamivir,High
+"runny nose, headache, facial pain",Sinusitis,Amoxicillin,Moderate
+"facial pain, runny nose, headache",Sinusitis,Amoxicillin,Low
+cough,Common Cold,Antihistamines,Moderate
+"diarrhea, nausea",Food Poisoning,"ORS, Loperamide",Moderate
+shortness of breath,COVID-19,"Paracetamol, Antivirals",Moderate
+"fatigue, joint pain, muscle pain",Arthritis,Ibuprofen,Moderate
+"runny nose, headache, facial pain",Sinusitis,Amoxicillin,Low
+"joint pain, muscle pain, fatigue",Arthritis,Ibuprofen,Moderate
+"runny nose, headache",Sinusitis,Amoxicillin,Moderate
+"runny nose, facial pain, headache",Sinusitis,Amoxicillin,High
+"runny nose, sore throat, cough",Common Cold,Antihistamines,High
+fatigue,Arthritis,Ibuprofen,High
+"joint pain, fatigue, muscle pain",Arthritis,Ibuprofen,High
+"nausea, headache, sensitivity to light",Migraine,Sumatriptan,High
+"nausea, headache",Migraine,Sumatriptan,Low
+runny nose,Sinusitis,Amoxicillin,Moderate
+"sensitivity to light, headache",Migraine,Sumatriptan,High
+facial pain,Sinusitis,Amoxicillin,Moderate
+"runny nose, cough, sore throat",Common Cold,Antihistamines,High
+vomiting,Food Poisoning,"ORS, Loperamide",Low
+"sore throat, rash",Allergy,Loratadine,Moderate
+"runny nose, headache",Sinusitis,Amoxicillin,Low
+"sore throat, rash, runny nose",Allergy,Loratadine,Low
+"nausea, diarrhea, vomiting",Food Poisoning,"ORS, Loperamide",Low
+"cough, fever",COVID-19,"Paracetamol, Antivirals",Low
+"cough, sore throat",Common Cold,Antihistamines,High
+"sore throat, rash",Allergy,Loratadine,Moderate
+"sensitivity to light, nausea",Migraine,Sumatriptan,Low
+"diarrhea, vomiting",Food Poisoning,"ORS, Loperamide",Low
+"diarrhea, vomiting",Food Poisoning,"ORS, Loperamide",High
+"facial pain, headache, runny nose",Sinusitis,Amoxicillin,Moderate
+"cough, shortness of breath",COVID-19,"Paracetamol, Antivirals",High
+joint pain,Arthritis,Ibuprofen,Moderate
+"runny nose, sore throat, cough",Common Cold,Antihistamines,Low
+runny nose,Allergy,Loratadine,Low
+"nausea, sensitivity to light",Migraine,Sumatriptan,Low
+"sensitivity to light, headache, nausea",Migraine,Sumatriptan,Low
+"sore throat, runny nose, cough",Common Cold,Antihistamines,Moderate
+"fever, cough, shortness of breath",COVID-19,"Paracetamol, Antivirals",Low
+"fever, cough, shortness of breath",COVID-19,"Paracetamol, Antivirals",Moderate
+headache,Migraine,Sumatriptan,Low
+"nausea, vomiting",Food Poisoning,"ORS, Loperamide",Moderate
+chest pain,Heart Attack,"Aspirin, Nitroglycerin",High
+"cough, fever",Flu,Oseltamivir,High
+runny nose,Common Cold,Antihistamines,Moderate
+"vomiting, nausea, abdominal pain",Gastritis,Omeprazole,Moderate
+"cough, runny nose",Common Cold,Antihistamines,Moderate
+muscle pain,Arthritis,Ibuprofen,Low
+"joint pain, muscle pain",Arthritis,Ibuprofen,Low
+"chest pain, shortness of breath",Heart Attack,"Aspirin, Nitroglycerin",Moderate
+"fever, shortness of breath, cough",COVID-19,"Paracetamol, Antivirals",Low
+"fever, fatigue, cough",Flu,Oseltamivir,Low
+rash,Allergy,Loratadine,High
+joint pain,Arthritis,Ibuprofen,Low
+"fever, shortness of breath",COVID-19,"Paracetamol, Antivirals",High
+"vomiting, abdominal pain, nausea",Gastritis,Omeprazole,Moderate
+"nausea, headache, sensitivity to light",Migraine,Sumatriptan,Moderate
+nausea,Gastritis,Omeprazole,Moderate
+"shortness of breath, chest pain, dizziness",Heart Attack,"Aspirin, Nitroglycerin",Moderate
+"runny nose, sore throat, cough",Common Cold,Antihistamines,Moderate
+shortness of breath,Heart Attack,"Aspirin, Nitroglycerin",Low
+"fever, cough",COVID-19,"Paracetamol, Antivirals",Low
+"fatigue, muscle pain",Arthritis,Ibuprofen,Low
+"sensitivity to light, nausea, headache",Migraine,Sumatriptan,Moderate
+sore throat,Allergy,Loratadine,Low
+"abdominal pain, vomiting",Gastritis,Omeprazole,Moderate
+"sore throat, runny nose",Allergy,Loratadine,Low
+"facial pain, runny nose, headache",Sinusitis,Amoxicillin,Moderate
+"runny nose, rash, sore throat",Allergy,Loratadine,High
+"cough, sore throat, runny nose",Common Cold,Antihistamines,High
+"shortness of breath, fever, cough",COVID-19,"Paracetamol, Antivirals",Low
+"headache, facial pain, runny nose",Sinusitis,Amoxicillin,Low
+"headache, runny nose, facial pain",Sinusitis,Amoxicillin,High
+runny nose,Sinusitis,Amoxicillin,Low
+"sensitivity to light, headache, nausea",Migraine,Sumatriptan,Low
+"nausea, abdominal pain",Gastritis,Omeprazole,High
+"shortness of breath, fever",COVID-19,"Paracetamol, Antivirals",Low
+"cough, shortness of breath",COVID-19,"Paracetamol, Antivirals",High
+"fatigue, cough, fever",Flu,Oseltamivir,Low
+runny nose,Common Cold,Antihistamines,Moderate
+"shortness of breath, cough, fever",COVID-19,"Paracetamol, Antivirals",Low
+sore throat,Allergy,Loratadine,Moderate
+"fatigue, cough, fever",Flu,Oseltamivir,High
+shortness of breath,COVID-19,"Paracetamol, Antivirals",Moderate
+"headache, sensitivity to light",Migraine,Sumatriptan,High
+vomiting,Gastritis,Omeprazole,Moderate
+runny nose,Common Cold,Antihistamines,High
+"runny nose, sore throat",Allergy,Loratadine,Moderate
+shortness of breath,COVID-19,"Paracetamol, Antivirals",Moderate
+headache,Sinusitis,Amoxicillin,Moderate
+"fatigue, cough",Flu,Oseltamivir,Moderate
+"sore throat, cough",Common Cold,Antihistamines,Low
+cough,Flu,Oseltamivir,High
+"muscle pain, joint pain",Arthritis,Ibuprofen,High
+"fatigue, cough",Flu,Oseltamivir,High
+"sensitivity to light, headache, nausea",Migraine,Sumatriptan,High
+nausea,Migraine,Sumatriptan,Moderate
+headache,Sinusitis,Amoxicillin,Moderate
+joint pain,Arthritis,Ibuprofen,Low
+"fever, cough, shortness of breath",COVID-19,"Paracetamol, Antivirals",Low
+fatigue,Arthritis,Ibuprofen,Low
+cough,COVID-19,"Paracetamol, Antivirals",Low
+"runny nose, headache, facial pain",Sinusitis,Amoxicillin,Moderate
+"fever, cough, shortness of breath",COVID-19,"Paracetamol, Antivirals",High
+"fatigue, muscle pain",Arthritis,Ibuprofen,High
+"diarrhea, vomiting, nausea",Food Poisoning,"ORS, Loperamide",Moderate
+"cough, fever",Flu,Oseltamivir,Low
+"dizziness, chest pain, shortness of breath",Heart Attack,"Aspirin, Nitroglycerin",High
+"nausea, sensitivity to light, headache",Migraine,Sumatriptan,Moderate
+"fatigue, fever, cough",Flu,Oseltamivir,High
+sore throat,Allergy,Loratadine,High
+"nausea, abdominal pain",Gastritis,Omeprazole,Low
+"fever, cough",Flu,Oseltamivir,High
+"fatigue, cough, fever",Flu,Oseltamivir,High
+cough,Common Cold,Antihistamines,Low
+"cough, fever, fatigue",Flu,Oseltamivir,High
+runny nose,Common Cold,Antihistamines,Moderate
+runny nose,Sinusitis,Amoxicillin,Moderate
+"runny nose, sore throat, rash",Allergy,Loratadine,High
+shortness of breath,Heart Attack,"Aspirin, Nitroglycerin",Low
+runny nose,Sinusitis,Amoxicillin,High
+"rash, sore throat",Allergy,Loratadine,Moderate
+"muscle pain, joint pain, fatigue",Arthritis,Ibuprofen,High
+"chest pain, dizziness",Heart Attack,"Aspirin, Nitroglycerin",Moderate
+fever,Flu,Oseltamivir,Moderate
+"fever, shortness of breath",COVID-19,"Paracetamol, Antivirals",Moderate
+"chest pain, dizziness",Heart Attack,"Aspirin, Nitroglycerin",High
+cough,Flu,Oseltamivir,High
+fatigue,Flu,Oseltamivir,Low
+"diarrhea, nausea",Food Poisoning,"ORS, Loperamide",Low
+rash,Allergy,Loratadine,Low
+nausea,Migraine,Sumatriptan,Low
+"nausea, headache, sensitivity to light",Migraine,Sumatriptan,High
+"shortness of breath, cough, fever",COVID-19,"Paracetamol, Antivirals",Moderate
+"nausea, sensitivity to light",Migraine,Sumatriptan,Low
+nausea,Migraine,Sumatriptan,Low
+"shortness of breath, chest pain, dizziness",Heart Attack,"Aspirin, Nitroglycerin",Low
+fatigue,Flu,Oseltamivir,Low
+fatigue,Flu,Oseltamivir,Low
+"nausea, vomiting",Gastritis,Omeprazole,High
+runny nose,Common Cold,Antihistamines,Low
+"runny nose, sore throat",Allergy,Loratadine,Low
+"headache, sensitivity to light",Migraine,Sumatriptan,Moderate
+"diarrhea, vomiting, nausea",Food Poisoning,"ORS, Loperamide",Low
+runny nose,Common Cold,Antihistamines,Moderate
+"fever, cough",Flu,Oseltamivir,High
+"abdominal pain, nausea, vomiting",Gastritis,Omeprazole,Moderate
+"rash, sore throat, runny nose",Allergy,Loratadine,Low
+"nausea, headache",Migraine,Sumatriptan,High
+sore throat,Common Cold,Antihistamines,High
+sensitivity to light,Migraine,Sumatriptan,High
+"vomiting, nausea",Gastritis,Omeprazole,Moderate
+"vomiting, abdominal pain, nausea",Gastritis,Omeprazole,High
+"facial pain, headache, runny nose",Sinusitis,Amoxicillin,High
+nausea,Food Poisoning,"ORS, Loperamide",Low
+"rash, sore throat",Allergy,Loratadine,High
+cough,Flu,Oseltamivir,Low
+"nausea, sensitivity to light",Migraine,Sumatriptan,High
+"joint pain, fatigue, muscle pain",Arthritis,Ibuprofen,Moderate
+cough,COVID-19,"Paracetamol, Antivirals",Moderate
+diarrhea,Food Poisoning,"ORS, Loperamide",High
+muscle pain,Arthritis,Ibuprofen,Low
+"shortness of breath, dizziness, chest pain",Heart Attack,"Aspirin, Nitroglycerin",Low
+runny nose,Sinusitis,Amoxicillin,Low
+muscle pain,Arthritis,Ibuprofen,Moderate
+"runny nose, headache, facial pain",Sinusitis,Amoxicillin,High
+"vomiting, abdominal pain, nausea",Gastritis,Omeprazole,High
+"muscle pain, joint pain, fatigue",Arthritis,Ibuprofen,High
+shortness of breath,Heart Attack,"Aspirin, Nitroglycerin",Low
+"rash, sore throat",Allergy,Loratadine,High
+rash,Allergy,Loratadine,High
+"abdominal pain, nausea",Gastritis,Omeprazole,Moderate
+"abdominal pain, vomiting",Gastritis,Omeprazole,High
+"runny nose, facial pain",Sinusitis,Amoxicillin,Moderate
+"cough, fever",Flu,Oseltamivir,Moderate
+"nausea, headache, sensitivity to light",Migraine,Sumatriptan,Moderate
+"sore throat, cough, runny nose",Common Cold,Antihistamines,Moderate
+fever,COVID-19,"Paracetamol, Antivirals",High
+headache,Sinusitis,Amoxicillin,Moderate
+"fatigue, fever, cough",Flu,Oseltamivir,Low
+"fever, shortness of breath",COVID-19,"Paracetamol, Antivirals",High
+"headache, runny nose",Sinusitis,Amoxicillin,High
+"vomiting, diarrhea, nausea",Food Poisoning,"ORS, Loperamide",Low
+"cough, fever",Flu,Oseltamivir,High
+"nausea, abdominal pain",Gastritis,Omeprazole,High
+dizziness,Heart Attack,"Aspirin, Nitroglycerin",High
+diarrhea,Food Poisoning,"ORS, Loperamide",Low
+vomiting,Food Poisoning,"ORS, Loperamide",Low
+"facial pain, headache, runny nose",Sinusitis,Amoxicillin,Moderate
+"dizziness, shortness of breath, chest pain",Heart Attack,"Aspirin, Nitroglycerin",Low
+fever,COVID-19,"Paracetamol, Antivirals",Low
+"headache, sensitivity to light, nausea",Migraine,Sumatriptan,High
+runny nose,Sinusitis,Amoxicillin,Moderate
+"vomiting, nausea, diarrhea",Food Poisoning,"ORS, Loperamide",Low
+joint pain,Arthritis,Ibuprofen,Moderate
+runny nose,Allergy,Loratadine,High
+"muscle pain, fatigue",Arthritis,Ibuprofen,High
+"runny nose, sore throat",Allergy,Loratadine,Moderate
+"fatigue, muscle pain, joint pain",Arthritis,Ibuprofen,Low
+"fever, cough, shortness of breath",COVID-19,"Paracetamol, Antivirals",Moderate
+"runny nose, rash",Allergy,Loratadine,High
+sore throat,Common Cold,Antihistamines,Moderate
+"dizziness, shortness of breath, chest pain",Heart Attack,"Aspirin, Nitroglycerin",High
+"nausea, headache",Migraine,Sumatriptan,Low
+nausea,Food Poisoning,"ORS, Loperamide",Low
+"rash, sore throat",Allergy,Loratadine,Low
+sore throat,Common Cold,Antihistamines,Low
+nausea,Food Poisoning,"ORS, Loperamide",Moderate
+"joint pain, fatigue, muscle pain",Arthritis,Ibuprofen,Low
+"cough, fatigue",Flu,Oseltamivir,High
+rash,Allergy,Loratadine,Moderate
+runny nose,Allergy,Loratadine,Low
+sore throat,Common Cold,Antihistamines,High
+"cough, fever, shortness of breath",COVID-19,"Paracetamol, Antivirals",High
+"fatigue, fever",Flu,Oseltamivir,Low
+runny nose,Allergy,Loratadine,Low
+"fatigue, fever",Flu,Oseltamivir,Low
+"facial pain, runny nose",Sinusitis,Amoxicillin,High
+"runny nose, headache, facial pain",Sinusitis,Amoxicillin,High
+"vomiting, nausea",Food Poisoning,"ORS, Loperamide",Moderate
+chest pain,Heart Attack,"Aspirin, Nitroglycerin",High
+"abdominal pain, vomiting",Gastritis,Omeprazole,High
+"runny nose, cough",Common Cold,Antihistamines,Moderate
+"rash, sore throat",Allergy,Loratadine,Moderate
+"fatigue, fever, cough",Flu,Oseltamivir,Low
+fever,Flu,Oseltamivir,High
+"fatigue, fever, cough",Flu,Oseltamivir,High
+vomiting,Food Poisoning,"ORS, Loperamide",High
+"headache, facial pain",Sinusitis,Amoxicillin,Moderate
+runny nose,Sinusitis,Amoxicillin,Low
+"vomiting, nausea",Gastritis,Omeprazole,Moderate
+runny nose,Allergy,Loratadine,High
+"diarrhea, nausea, vomiting",Food Poisoning,"ORS, Loperamide",Low
+fatigue,Flu,Oseltamivir,Low
+"headache, sensitivity to light",Migraine,Sumatriptan,Moderate
+"sensitivity to light, headache, nausea",Migraine,Sumatriptan,Low
+sore throat,Common Cold,Antihistamines,Moderate
+"runny nose, sore throat",Common Cold,Antihistamines,High
+"diarrhea, vomiting",Food Poisoning,"ORS, Loperamide",Low
+diarrhea,Food Poisoning,"ORS, Loperamide",Low
+"fever, cough",COVID-19,"Paracetamol, Antivirals",Low
+"chest pain, shortness of breath, dizziness",Heart Attack,"Aspirin, Nitroglycerin",Low
+"cough, fever, shortness of breath",COVID-19,"Paracetamol, Antivirals",Moderate
+"joint pain, fatigue, muscle pain",Arthritis,Ibuprofen,Moderate
+sore throat,Common Cold,Antihistamines,Low
+"facial pain, headache",Sinusitis,Amoxicillin,High
+"vomiting, nausea, diarrhea",Food Poisoning,"ORS, Loperamide",Low
+"fever, cough",COVID-19,"Paracetamol, Antivirals",High
+"rash, sore throat",Allergy,Loratadine,Moderate
+runny nose,Sinusitis,Amoxicillin,Low
+muscle pain,Arthritis,Ibuprofen,Moderate
+cough,Common Cold,Antihistamines,Low
+"muscle pain, joint pain",Arthritis,Ibuprofen,Low
+"sore throat, cough, runny nose",Common Cold,Antihistamines,Low
+"cough, sore throat, runny nose",Common Cold,Antihistamines,High
+"sensitivity to light, nausea",Migraine,Sumatriptan,High
+"facial pain, runny nose",Sinusitis,Amoxicillin,High
+cough,Common Cold,Antihistamines,Low
+"muscle pain, fatigue",Arthritis,Ibuprofen,Low
+"vomiting, diarrhea",Food Poisoning,"ORS, Loperamide",Moderate
+nausea,Food Poisoning,"ORS, Loperamide",Low
+sensitivity to light,Migraine,Sumatriptan,Low
+"headache, facial pain, runny nose",Sinusitis,Amoxicillin,High
+"fatigue, muscle pain",Arthritis,Ibuprofen,Low
+joint pain,Arthritis,Ibuprofen,Moderate
+"fatigue, joint pain, muscle pain",Arthritis,Ibuprofen,Moderate
+"shortness of breath, fever, cough",COVID-19,"Paracetamol, Antivirals",Moderate
+"runny nose, cough",Common Cold,Antihistamines,Moderate
+runny nose,Allergy,Loratadine,High
+vomiting,Food Poisoning,"ORS, Loperamide",Low
+"diarrhea, nausea, vomiting",Food Poisoning,"ORS, Loperamide",High
+"vomiting, abdominal pain, nausea",Gastritis,Omeprazole,Low
+sore throat,Allergy,Loratadine,Moderate
+diarrhea,Food Poisoning,"ORS, Loperamide",Low
+sensitivity to light,Migraine,Sumatriptan,High
+"rash, sore throat",Allergy,Loratadine,Low
+muscle pain,Arthritis,Ibuprofen,Low
+"chest pain, shortness of breath",Heart Attack,"Aspirin, Nitroglycerin",Low
+"fever, cough, fatigue",Flu,Oseltamivir,High
+"sore throat, runny nose, rash",Allergy,Loratadine,Moderate
+"shortness of breath, dizziness, chest pain",Heart Attack,"Aspirin, Nitroglycerin",Low
+shortness of breath,Heart Attack,"Aspirin, Nitroglycerin",Low
+"cough, sore throat",Common Cold,Antihistamines,Moderate
+"nausea, vomiting, diarrhea",Food Poisoning,"ORS, Loperamide",Low
+"fever, shortness of breath, cough",COVID-19,"Paracetamol, Antivirals",Moderate
+joint pain,Arthritis,Ibuprofen,Low
+sore throat,Allergy,Loratadine,Moderate
+"rash, sore throat, runny nose",Allergy,Loratadine,Low
+"chest pain, shortness of breath, dizziness",Heart Attack,"Aspirin, Nitroglycerin",Low
+muscle pain,Arthritis,Ibuprofen,High
+vomiting,Food Poisoning,"ORS, Loperamide",Low
+"cough, sore throat",Common Cold,Antihistamines,Low
+"chest pain, shortness of breath",Heart Attack,"Aspirin, Nitroglycerin",Moderate
+sore throat,Allergy,Loratadine,Low
+"nausea, vomiting, diarrhea",Food Poisoning,"ORS, Loperamide",Low
+rash,Allergy,Loratadine,High
+cough,COVID-19,"Paracetamol, Antivirals",Moderate
+vomiting,Gastritis,Omeprazole,Low
+"nausea, headache",Migraine,Sumatriptan,Low
+"vomiting, nausea",Food Poisoning,"ORS, Loperamide",High
+"fever, cough, fatigue",Flu,Oseltamivir,Low
+facial pain,Sinusitis,Amoxicillin,Moderate
+"nausea, vomiting, abdominal pain",Gastritis,Omeprazole,High
+"chest pain, shortness of breath",Heart Attack,"Aspirin, Nitroglycerin",High
+"headache, sensitivity to light",Migraine,Sumatriptan,Low
+runny nose,Common Cold,Antihistamines,Low
+nausea,Migraine,Sumatriptan,High
+nausea,Food Poisoning,"ORS, Loperamide",Moderate
+"vomiting, diarrhea, nausea",Food Poisoning,"ORS, Loperamide",Low
+sore throat,Common Cold,Antihistamines,Moderate
+diarrhea,Food Poisoning,"ORS, Loperamide",Low
+headache,Sinusitis,Amoxicillin,Low
+"cough, fever, fatigue",Flu,Oseltamivir,Moderate
+"chest pain, dizziness",Heart Attack,"Aspirin, Nitroglycerin",Moderate
+nausea,Gastritis,Omeprazole,High
+"runny nose, sore throat",Common Cold,Antihistamines,Moderate
+facial pain,Sinusitis,Amoxicillin,Moderate
+vomiting,Gastritis,Omeprazole,Moderate
+"vomiting, diarrhea",Food Poisoning,"ORS, Loperamide",Low
+"headache, sensitivity to light",Migraine,Sumatriptan,Moderate
+"fever, cough, fatigue",Flu,Oseltamivir,Moderate
+nausea,Gastritis,Omeprazole,Low
+"sore throat, cough, runny nose",Common Cold,Antihistamines,Moderate
+vomiting,Gastritis,Omeprazole,Low
+"nausea, headache",Migraine,Sumatriptan,High
+"nausea, headache",Migraine,Sumatriptan,Low
+cough,COVID-19,"Paracetamol, Antivirals",High
+"shortness of breath, cough, fever",COVID-19,"Paracetamol, Antivirals",Moderate
+"muscle pain, fatigue, joint pain",Arthritis,Ibuprofen,Low
+runny nose,Sinusitis,Amoxicillin,Low
+"headache, nausea, sensitivity to light",Migraine,Sumatriptan,Moderate
+"joint pain, muscle pain",Arthritis,Ibuprofen,Moderate
+"nausea, diarrhea",Food Poisoning,"ORS, Loperamide",High
+"sore throat, runny nose",Allergy,Loratadine,High
+"headache, nausea",Migraine,Sumatriptan,Low
+"joint pain, muscle pain, fatigue",Arthritis,Ibuprofen,High
+"sore throat, runny nose, cough",Common Cold,Antihistamines,Low
+dizziness,Heart Attack,"Aspirin, Nitroglycerin",Moderate
+headache,Sinusitis,Amoxicillin,Low
+"cough, fever, fatigue",Flu,Oseltamivir,Moderate
+nausea,Gastritis,Omeprazole,Low
+facial pain,Sinusitis,Amoxicillin,Low
+"fatigue, fever, cough",Flu,Oseltamivir,Low
+vomiting,Gastritis,Omeprazole,High
+cough,COVID-19,"Paracetamol, Antivirals",Moderate
+"cough, runny nose, sore throat",Common Cold,Antihistamines,Moderate
+"fever, shortness of breath, cough",COVID-19,"Paracetamol, Antivirals",Low
+"abdominal pain, nausea",Gastritis,Omeprazole,High
+"facial pain, runny nose",Sinusitis,Amoxicillin,High
+"shortness of breath, fever, cough",COVID-19,"Paracetamol, Antivirals",High
+"nausea, vomiting, abdominal pain",Gastritis,Omeprazole,Moderate
+cough,Common Cold,Antihistamines,Moderate
+shortness of breath,COVID-19,"Paracetamol, Antivirals",Low
+"runny nose, facial pain, headache",Sinusitis,Amoxicillin,High
+"vomiting, nausea, diarrhea",Food Poisoning,"ORS, Loperamide",High
+fatigue,Arthritis,Ibuprofen,High
+"sore throat, rash",Allergy,Loratadine,Moderate
+"headache, facial pain, runny nose",Sinusitis,Amoxicillin,High
+diarrhea,Food Poisoning,"ORS, Loperamide",Low
+fever,Flu,Oseltamivir,High
+"runny nose, headache",Sinusitis,Amoxicillin,Moderate
+joint pain,Arthritis,Ibuprofen,High
+abdominal pain,Gastritis,Omeprazole,Moderate
+"cough, fatigue, fever",Flu,Oseltamivir,Low
+"cough, runny nose, sore throat",Common Cold,Antihistamines,Moderate
+"sore throat, rash",Allergy,Loratadine,Low
+"rash, runny nose",Allergy,Loratadine,Moderate
+"vomiting, diarrhea, nausea",Food Poisoning,"ORS, Loperamide",High
+abdominal pain,Gastritis,Omeprazole,High
+"dizziness, chest pain",Heart Attack,"Aspirin, Nitroglycerin",High
+vomiting,Food Poisoning,"ORS, Loperamide",Low
+nausea,Food Poisoning,"ORS, Loperamide",Low
+shortness of breath,COVID-19,"Paracetamol, Antivirals",High
+"nausea, diarrhea",Food Poisoning,"ORS, Loperamide",Moderate
+"runny nose, cough",Common Cold,Antihistamines,Moderate
+"cough, shortness of breath, fever",COVID-19,"Paracetamol, Antivirals",Moderate
+sensitivity to light,Migraine,Sumatriptan,Moderate
+"facial pain, runny nose, headache",Sinusitis,Amoxicillin,Moderate
+"diarrhea, vomiting, nausea",Food Poisoning,"ORS, Loperamide",Low
+"fatigue, muscle pain, joint pain",Arthritis,Ibuprofen,High
+"cough, fatigue, fever",Flu,Oseltamivir,Moderate
+"nausea, headache",Migraine,Sumatriptan,High
+dizziness,Heart Attack,"Aspirin, Nitroglycerin",Low
+"facial pain, headache, runny nose",Sinusitis,Amoxicillin,High
+cough,Common Cold,Antihistamines,High
+"diarrhea, vomiting",Food Poisoning,"ORS, Loperamide",Low
+"fatigue, muscle pain",Arthritis,Ibuprofen,Moderate
+"fever, cough, fatigue",Flu,Oseltamivir,Low
+nausea,Food Poisoning,"ORS, Loperamide",Low
+"abdominal pain, nausea",Gastritis,Omeprazole,Moderate
+nausea,Gastritis,Omeprazole,Low
+"cough, fever, shortness of breath",COVID-19,"Paracetamol, Antivirals",Low
+headache,Migraine,Sumatriptan,Low
+"chest pain, dizziness, shortness of breath",Heart Attack,"Aspirin, Nitroglycerin",Moderate
+"sore throat, runny nose, rash",Allergy,Loratadine,High
+"shortness of breath, fever, cough",COVID-19,"Paracetamol, Antivirals",Moderate
+fever,COVID-19,"Paracetamol, Antivirals",Moderate
+shortness of breath,COVID-19,"Paracetamol, Antivirals",High
+"shortness of breath, cough",COVID-19,"Paracetamol, Antivirals",Low
+"fever, cough, fatigue",Flu,Oseltamivir,High
+"headache, nausea, sensitivity to light",Migraine,Sumatriptan,High
+cough,Common Cold,Antihistamines,Moderate
+nausea,Gastritis,Omeprazole,Low
+"sore throat, runny nose",Allergy,Loratadine,High
+fever,COVID-19,"Paracetamol, Antivirals",High
+"vomiting, diarrhea",Food Poisoning,"ORS, Loperamide",High
+"rash, sore throat",Allergy,Loratadine,High
+"diarrhea, vomiting",Food Poisoning,"ORS, Loperamide",High
+runny nose,Common Cold,Antihistamines,Moderate
+joint pain,Arthritis,Ibuprofen,Moderate
+cough,COVID-19,"Paracetamol, Antivirals",Moderate
+"cough, fever, shortness of breath",COVID-19,"Paracetamol, Antivirals",Low
+"sore throat, runny nose",Allergy,Loratadine,Moderate
+"muscle pain, fatigue, joint pain",Arthritis,Ibuprofen,Moderate
+"facial pain, headache",Sinusitis,Amoxicillin,Moderate
+"sore throat, runny nose",Common Cold,Antihistamines,Low
+"nausea, headache, sensitivity to light",Migraine,Sumatriptan,Low
+"runny nose, sore throat",Allergy,Loratadine,Low
+chest pain,Heart Attack,"Aspirin, Nitroglycerin",Moderate
+abdominal pain,Gastritis,Omeprazole,High
+shortness of breath,COVID-19,"Paracetamol, Antivirals",Low
+nausea,Migraine,Sumatriptan,High
+chest pain,Heart Attack,"Aspirin, Nitroglycerin",Moderate
+"fever, shortness of breath",COVID-19,"Paracetamol, Antivirals",Low
+runny nose,Allergy,Loratadine,High
+"sore throat, runny nose",Common Cold,Antihistamines,High
+"shortness of breath, fever",COVID-19,"Paracetamol, Antivirals",Low
+"headache, facial pain",Sinusitis,Amoxicillin,High
+fatigue,Flu,Oseltamivir,High
+"cough, fever",Flu,Oseltamivir,High
+"fever, cough",Flu,Oseltamivir,Low
+vomiting,Food Poisoning,"ORS, Loperamide",Low
+vomiting,Food Poisoning,"ORS, Loperamide",Moderate
+"cough, fatigue",Flu,Oseltamivir,High
+"abdominal pain, vomiting, nausea",Gastritis,Omeprazole,Low
+"abdominal pain, vomiting",Gastritis,Omeprazole,Moderate
+"chest pain, dizziness",Heart Attack,"Aspirin, Nitroglycerin",Low
+"muscle pain, joint pain",Arthritis,Ibuprofen,High
+sore throat,Allergy,Loratadine,Moderate
+"sore throat, runny nose",Common Cold,Antihistamines,High
+"cough, sore throat",Common Cold,Antihistamines,Low
+"sensitivity to light, nausea, headache",Migraine,Sumatriptan,Moderate
+"runny nose, sore throat",Allergy,Loratadine,Moderate
+"vomiting, nausea",Food Poisoning,"ORS, Loperamide",High
+"runny nose, cough, sore throat",Common Cold,Antihistamines,Moderate
+runny nose,Common Cold,Antihistamines,Low
+"fatigue, cough",Flu,Oseltamivir,High
+"facial pain, runny nose",Sinusitis,Amoxicillin,Moderate
+"nausea, diarrhea, vomiting",Food Poisoning,"ORS, Loperamide",High
+"vomiting, nausea",Gastritis,Omeprazole,Low
+"sensitivity to light, headache",Migraine,Sumatriptan,Low
+runny nose,Allergy,Loratadine,Moderate
+"sore throat, runny nose",Allergy,Loratadine,High
+"cough, runny nose, sore throat",Common Cold,Antihistamines,Moderate
+"dizziness, chest pain",Heart Attack,"Aspirin, Nitroglycerin",Low
+"fever, fatigue, cough",Flu,Oseltamivir,Low
+"headache, nausea",Migraine,Sumatriptan,Low
+"fever, fatigue, cough",Flu,Oseltamivir,Moderate
+"nausea, diarrhea, vomiting",Food Poisoning,"ORS, Loperamide",Low
+"diarrhea, nausea",Food Poisoning,"ORS, Loperamide",Low
+runny nose,Common Cold,Antihistamines,Moderate
+"runny nose, sore throat",Allergy,Loratadine,High
+"nausea, diarrhea, vomiting",Food Poisoning,"ORS, Loperamide",Low
+shortness of breath,Heart Attack,"Aspirin, Nitroglycerin",High
+"nausea, abdominal pain",Gastritis,Omeprazole,High
+"fatigue, muscle pain",Arthritis,Ibuprofen,High
+"diarrhea, vomiting",Food Poisoning,"ORS, Loperamide",High
+"sore throat, rash",Allergy,Loratadine,High
+"cough, shortness of breath, fever",COVID-19,"Paracetamol, Antivirals",High
+"sore throat, runny nose",Common Cold,Antihistamines,Moderate
+cough,COVID-19,"Paracetamol, Antivirals",Moderate
+cough,Flu,Oseltamivir,Moderate
+"joint pain, fatigue, muscle pain",Arthritis,Ibuprofen,High
+"sore throat, rash",Allergy,Loratadine,High
+"abdominal pain, nausea, vomiting",Gastritis,Omeprazole,Moderate
+"abdominal pain, vomiting, nausea",Gastritis,Omeprazole,High
+"facial pain, runny nose",Sinusitis,Amoxicillin,Low
+"runny nose, headache",Sinusitis,Amoxicillin,High
